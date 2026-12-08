@@ -1,0 +1,233 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Century;
+}
+html {
+            scroll-behavior: smooth;
+        }
+header{
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(../back.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    min-height: 100px;
+}
+ul{
+    float:right;
+    list-style: none;
+    margin-top: 30px;
+    min-height: 400px;
+    margin-right: 60px;
+    font-size: 17px;
+}
+ul li{
+    display: inline-block;
+}
+ul li a{
+text-decoration: none;
+color: #fff;
+padding: 5px 20px;
+border: 1px solid transparent;
+transition: 0.5 ease;
+}
+ul li a:hover{
+    background-color: #fff;
+    color: #000;
+}
+ul li.active a{
+    background-color: #fff;
+    color: #000;
+}
+.logo img{
+float: left;
+width: 150px;
+height: auto;
+}
+.main{
+    max-width: 1200px;
+    margin: auto;
+}
+.title{
+            min-height: 400px;
+}
+body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #f4f7fc;
+}
+.container {
+            width: 92%;
+            max-width: 1000px;
+            margin: auto;
+        }
+.title{
+position: absolute;
+top: 46%;
+left: 50%;
+transform: translate(-50%,-50%);
+}
+.title{
+    max-width: 850px;
+            padding: 30px;
+            border-radius: 22px;
+            background: rgba(8, 25, 52, 0.45);
+            line-height: none;
+}
+h1{
+    margin: auto;
+    color: #d2d7e1;
+    font-family: Georgia, serif;
+}
+.tit{
+    margin: auto;
+    color: rgb(200, 100, 126);
+    font-size: 30px;
+    text-transform: uppercase;
+    line-height: none;
+}
+.tle{
+color: rgb(200, 100, 126);
+    margin: auto;
+    font-size: 30px;
+    text-transform: uppercase;
+    line-height: none;
+}
+.tagline{
+    font-size: 15px;
+    font-style: italic;
+    color:#f89900;
+}
+        .details {
+            margin:auto;
+            font-weight: bold;
+            color: white
+        }
+.button{
+            display: inline-block;
+            margin: 40px;
+            padding: 12px 22px;
+            border-radius: 28px;
+            background: linear-gradient(
+                100deg,
+                #2458bd,
+                #bd2442
+            );
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+}
+.button2{
+            display: inline-block;
+            margin: 20px;
+            padding: 12px 22px;
+            border-radius: 28px;
+            background: linear-gradient(
+                100deg,
+                #2458bd,
+                #bd2442
+            );
+            color: rgb(247, 243, 243);
+            text-decoration: none;
+            font-weight: bold;
+}
+
+
+.about-panel {
+    text-align: center;
+    font-size: 20px;
+    background-color: #4b25c0;
+    padding: 100px;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(16,43,85,.08);
+}
+.content-section {
+    text-align: center;
+    margin-bottom: 58px 0;
+    padding: 10px;
+    background:  linear-gradient(
+                100deg,
+                #2458bd,
+                #bd2442
+            );
+    color:#d7d8dc
+}
+.content-section h2 {
+    padding: 30px;
+    font-family: Georgia, serif;
+    font-size: 50px;
+    color:#030216
+    
+}
+.contebt-section p {
+    text-align: center;
+    margin-bottom: 20px;
+    text-decoration: rgb(68, 8, 197);
+}
+.poster {
+            display: block;
+            width: 100%;
+            max-width: 700px;
+            margin: 25px auto;
+            border-radius: 14px;
+        }
+         #join {
+            color: white;
+            text-align: center;
+            background: linear-gradient(
+                115deg,
+                #102b55,
+                #244f91,
+                #9d1f3b
+            );
+        }
+
+        #join h2 {
+            color: white;
+        }
+
+        #join a {
+            color: white;
+        }
+.button-link {
+    display: inline-block;
+            margin: 40px;
+            padding: 12px 22px;
+            border-radius: 28px;
+            background: linear-gradient(
+                100deg,
+                #2458bd,
+                #bd2442
+            );
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+}
+        footer {
+            padding: 24px;
+            text-align: center;
+            color: white;
+            background: #091a34;
+        }
+
+        @media (max-width: 650px) {
+            nav ul {
+                flex-wrap: wrap;
+                gap: 2px;
+            }
+
+            nav a {
+                padding: 9px 12px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+
+            .lists-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+    
